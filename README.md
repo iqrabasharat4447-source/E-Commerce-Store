@@ -1,4 +1,4 @@
-# E-Commerce Store
+# E-Commerce Store web app
 
 A web-based e-commerce store project, built as a portfolio project.
 
