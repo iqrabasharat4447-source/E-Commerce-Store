@@ -4,7 +4,7 @@ A web-based e-commerce store project, built as a portfolio project.
 
 ## 🌐 Live Demo
 
-[View the live website](https://website-c1f022.netlify.app)
+[View the live website](https://website-5d5883.netlify.app/#/)
 
 ## 📌 About
 
