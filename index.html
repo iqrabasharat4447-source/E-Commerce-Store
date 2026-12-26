@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ShopSphere — thoughtful everyday essentials for your workspace, commute and home.">
+  <meta name="theme-color" content="#245b43">
+  <title>ShopSphere | Everyday Essentials</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap top">
+      <button class="brand" id="brand" aria-label="ShopSphere home">ShopSphere</button>
+      <form class="search" id="searchForm" role="search">
+        <input id="search" type="search" placeholder="Search products..." aria-label="Search products">
+      </form>
+      <nav class="actions" aria-label="Main navigation">
+        <button id="wishBtn" type="button">♡ Saved (0)</button>
+        <button id="cartBtn" type="button">Cart (0)</button>
+        <button id="accountBtn" type="button">Sign in</button>
+        <button id="adminBtn" type="button">Admin</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="empty">Loading ShopSphere…</div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <strong>ShopSphere</strong>
+      <p class="mini">Thoughtful essentials for everyday life. Demo storefront — no real payments are processed.</p>
+    </div>
+  </footer>
+  <div id="modal"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
